@@ -55,29 +55,3 @@ Por isso, usamos `try/catch` e `response.ok` em conjunto para cobrir os dois cen
 - **`try/catch/finally` (Erros de Rede + Exceções Lançadas):**
   O bloco `try` envolve toda a operação assíncrona. Se ocorrer uma falha de conexão (rede) **ou** se lançarmos um erro por `!resposta.ok`, a execução salta imediatamente para o bloco `catch (err)`, onde atualizamos o estado `error` para exibir um feedback amigável ao usuário sem quebrar a aplicação. Por fim, o `finally` garante que `setLoading(false)` seja executado em qualquer cenário (sucesso ou falha).
 
----
-
-## 🚀 Como Executar Localmente
-
-```bash
-# 1. Instalar as dependências
-npm install
-
-# 2. Iniciar o servidor de desenvolvimento
-npm run dev
-```
-
-Acesse `http://localhost:5173` no navegador.
-
----
-
-## 📦 Como Subir para o GitHub (Entrega)
-
-```bash
-git init
-git add .
-git commit -m "feat: implementa buscador PokeAPI com async/await, useEffect, tratamento de 404 e Tailwind"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
-git push -u origin main
-```
